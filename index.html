@@ -1,4 +1,3 @@
-HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -251,9 +250,9 @@ HTML
 
         .tab-content {
             display: none;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 24px;
-            align-items: stretch;
+            width: 100%;
         }
 
         .tab-content.active {
@@ -262,7 +261,7 @@ HTML
 
         .output-box {
             background: rgba(255, 255, 255, 0.03);
-            padding: 28px;
+            padding: 24px;
             border-radius: 14px;
             border: 1px solid rgba(255, 255, 255, 0.06);
             cursor: pointer;
@@ -270,11 +269,8 @@ HTML
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            aspect-ratio: 1 / 1;
-        }
-
-        .output-box.show-image {
-            aspect-ratio: auto;
+            height: 290px;
+            overflow: hidden;
         }
 
         .output-box:hover {
@@ -284,37 +280,38 @@ HTML
 
         .output-box h3 {
             color: #ffffff;
-            font-size: 1.2rem;
-            margin-bottom: 12px;
+            font-size: 1.05rem;
+            line-height: 1.4;
+            margin-bottom: 8px;
         }
 
         .click-hint {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             color: #ff6b9d;
             display: block;
-            margin-top: auto;
+            margin-bottom: 10px;
         }
 
-        /* Side-by-side Image Container */
+        /* Image Container inside uniform box */
         .img-container {
             display: none;
-            margin-top: 16px;
-            gap: 12px;
+            margin-top: auto;
+            gap: 10px;
             width: 100%;
+            height: 135px;
             justify-content: center;
             align-items: center;
         }
 
         .output-box.show-image .img-container {
             display: flex;
-            flex-wrap: wrap;
         }
 
         .output-img-preview {
-            flex: 1 1 calc(50% - 6px);
-            max-width: 100%;
-            height: auto;
-            max-height: 350px;
+            flex: 1;
+            min-width: 0;
+            width: 100%;
+            height: 100%;
             border-radius: 8px;
             border: 1px solid rgba(255, 107, 157, 0.3);
             object-fit: contain;
@@ -348,6 +345,12 @@ HTML
         }
 
         /* Responsive Fixes */
+        @media (max-width: 992px) {
+            .tab-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         @media (max-width: 768px) {
             header {
                 flex-wrap: wrap;
@@ -394,9 +397,8 @@ HTML
                 padding: 24px;
             }
 
-            .output-box {
-                aspect-ratio: auto;
-                min-height: 180px;
+            .tab-content {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -416,10 +418,6 @@ HTML
             }
 
             .tab-btn {
-                flex: 1 1 100%;
-            }
-
-            .output-img-preview {
                 flex: 1 1 100%;
             }
         }
@@ -498,8 +496,10 @@ HTML
         <!-- Tab 3: Quizzes -->
         <div id="quizzes" class="tab-content">
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Quiz 1</h3>
-                <span class="click-hint">Click to view/hide images</span>
+                <div>
+                    <h3>Quiz 1</h3>
+                    <span class="click-hint">Click to view/hide images</span>
+                </div>
                 <div class="img-container">
                     <img src="quiz1.jpg" alt="Quiz 1 Image 1" class="output-img-preview">
                     <img src="quiz1(2).jpg" alt="Quiz 1 Image 2" class="output-img-preview">
@@ -507,40 +507,50 @@ HTML
             </div>
 
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Quiz 2: Requirements Analysis & Unified Modeling Language</h3>
-                <span class="click-hint">Click to view/hide image</span>
+                <div>
+                    <h3>Quiz 2: Requirements Analysis & Unified Modeling Language</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
                 <div class="img-container">
                     <img src="quiz2.jpg" alt="Quiz 2 Score" class="output-img-preview">
                 </div>
             </div>
 
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Quiz 3: The SOLID Principles</h3>
-                <span class="click-hint">Click to view/hide image</span>
+                <div>
+                    <h3>Quiz 3: The SOLID Principles</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
                 <div class="img-container">
                     <img src="quiz3.jpg" alt="Quiz 3 Score" class="output-img-preview">
                 </div>
             </div>
 
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Quiz 4: Software Review & Inspection</h3>
-                <span class="click-hint">Click to view/hide image</span>
+                <div>
+                    <h3>Quiz 4: Software Review & Inspection</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
                 <div class="img-container">
                     <img src="quiz4.jpg" alt="Quiz 4 Score" class="output-img-preview">
                 </div>
             </div>
 
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Quiz 5: Advanced Software Architecture and Design Principles</h3>
-                <span class="click-hint">Click to view/hide image</span>
+                <div>
+                    <h3>Quiz 5: Advanced Software Architecture and Design Principles</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
                 <div class="img-container">
                     <img src="quiz5.jpg" alt="Quiz 5 Score" class="output-img-preview">
                 </div>
             </div>
 
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Long Quiz: Emerging Technologies, Requirements Analysis, SOLID Principles & Design Patterns</h3>
-                <span class="click-hint">Click to view/hide image</span>
+                <div>
+                    <h3>Long Quiz: Emerging Technologies, Requirements Analysis, SOLID Principles & Design Patterns</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
                 <div class="img-container">
                     <img src="longquiz.jpg" alt="Long Quiz Score" class="output-img-preview">
                 </div>
@@ -550,8 +560,10 @@ HTML
         <!-- Tab 4: Exams -->
         <div id="exams" class="tab-content">
             <div class="output-box" onclick="toggleImage(this)">
-                <h3>Midterm</h3>
-                <span class="click-hint">Click to view/hide image</span>
+                <div>
+                    <h3>Midterm</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
                 <div class="img-container">
                     <img src="exam.HEIC" alt="Midterm Score" class="output-img-preview">
                 </div>
