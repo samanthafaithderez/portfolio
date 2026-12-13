@@ -292,6 +292,19 @@
             margin-bottom: 10px;
         }
 
+        .project-link {
+            display: inline-block;
+            color: #ff6b9d;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
         /* Image Container inside uniform box */
         .img-container {
             display: none;
@@ -467,29 +480,47 @@
         
         <!-- Filter Tabs -->
         <div class="tab-buttons">
-            <button class="tab-btn active" onclick="switchTab(event, 'assignments')">Assignments</button>
-            <button class="tab-btn" onclick="switchTab(event, 'labs')">Laboratories</button>
+            <button class="tab-btn active" onclick="switchTab(event, 'final-grades')">Final Project Grades</button>
+            <button class="tab-btn" onclick="switchTab(event, 'project-links')">Project Links</button>
             <button class="tab-btn" onclick="switchTab(event, 'quizzes')">Quizzes</button>
             <button class="tab-btn" onclick="switchTab(event, 'exams')">Exams</button>
         </div>
 
-        <!-- Tab 1: Assignments -->
-        <div id="assignments" class="tab-content active">
-            <div class="output-box">
-                <h3>Assignment 1</h3>
+        <!-- Tab 1: Final Project Grades -->
+        <div id="final-grades" class="tab-content active">
+            <div class="output-box" onclick="toggleImage(this)">
+                <div>
+                    <h3>Final Project Grade 1</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
+                <div class="img-container">
+                    <img src="finalgrade1.jpg" alt="Final Project Grade 1" class="output-img-preview">
+                </div>
             </div>
-            <div class="output-box">
-                <h3>Assignment 2</h3>
+            <div class="output-box" onclick="toggleImage(this)">
+                <div>
+                    <h3>Final Project Grade 2</h3>
+                    <span class="click-hint">Click to view/hide image</span>
+                </div>
+                <div class="img-container">
+                    <img src="finalgrade2.jpg" alt="Final Project Grade 2" class="output-img-preview">
+                </div>
             </div>
         </div>
 
-        <!-- Tab 2: Laboratories -->
-        <div id="labs" class="tab-content">
+        <!-- Tab 2: Project Links -->
+        <div id="project-links" class="tab-content">
             <div class="output-box">
-                <h3>Laboratory 1</h3>
+                <div>
+                    <h3>Project 1</h3>
+                    <a href="#" target="_blank" class="project-link">View Project &rarr;</a>
+                </div>
             </div>
             <div class="output-box">
-                <h3>Laboratory 2</h3>
+                <div>
+                    <h3>Project 2</h3>
+                    <a href="#" target="_blank" class="project-link">View Project &rarr;</a>
+                </div>
             </div>
         </div>
 
