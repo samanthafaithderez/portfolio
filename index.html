@@ -238,6 +238,7 @@
             cursor: pointer;
             font-size: 0.95rem;
             font-weight: 500;
+            outline: none;
             transition: all 0.2s ease;
         }
 
@@ -251,6 +252,7 @@
             display: none;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 24px;
+            align-items: start;
         }
 
         .tab-content.active {
@@ -486,6 +488,46 @@
                 <div class="img-container">
                     <img src="quiz1.jpg" alt="Quiz 1 Image 1" class="output-img-preview">
                     <img src="quiz1(2).jpg" alt="Quiz 1 Image 2" class="output-img-preview">
+                </div>
+            </div>
+
+            <div class="output-box" onclick="toggleImage(this)">
+                <h3>Quiz 2: Requirements Analysis & Unified Modeling Language</h3>
+                <span class="click-hint">Click to view/hide image</span>
+                <div class="img-container">
+                    <img src="quiz2.jpg" alt="Quiz 2 Score" class="output-img-preview">
+                </div>
+            </div>
+
+            <div class="output-box" onclick="toggleImage(this)">
+                <h3>Quiz 3: The SOLID Principles</h3>
+                <span class="click-hint">Click to view/hide image</span>
+                <div class="img-container">
+                    <img src="quiz3.jpg" alt="Quiz 3 Score" class="output-img-preview">
+                </div>
+            </div>
+
+            <div class="output-box" onclick="toggleImage(this)">
+                <h3>Quiz 4: Software Review & Inspection</h3>
+                <span class="click-hint">Click to view/hide image</span>
+                <div class="img-container">
+                    <img src="quiz4.jpg" alt="Quiz 4 Score" class="output-img-preview">
+                </div>
+            </div>
+
+            <div class="output-box" onclick="toggleImage(this)">
+                <h3>Quiz 5: Advanced Software Architecture and Design Principles</h3>
+                <span class="click-hint">Click to view/hide image</span>
+                <div class="img-container">
+                    <img src="quiz5.jpg" alt="Quiz 5 Score" class="output-img-preview">
+                </div>
+            </div>
+
+            <div class="output-box" onclick="toggleImage(this)">
+                <h3>Long Quiz: Emerging Technologies, Requirements Analysis, SOLID Principles & Design Patterns</h3>
+                <span class="click-hint">Click to view/hide image</span>
+                <div class="img-container">
+                    <img src="longquiz.jpg" alt="Long Quiz Score" class="output-img-preview">
                 </div>
             </div>
         </div>
